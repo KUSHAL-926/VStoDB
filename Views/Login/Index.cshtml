@@ -1,0 +1,26 @@
+﻿@model List<VStoDB.Models.LgnCred>
+
+<h2>Students</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Attendence</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var student in Model)
+        {
+            <tr>
+                <td>@student.Id</td>
+                <td>@student.LoginName</td>
+                <td>@student.LoginPass</td>
+                @* <td>@student.Email</td> *@
+            </tr>
+        }
+    </tbody>
+</table>
